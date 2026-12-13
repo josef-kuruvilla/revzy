@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Short customer links: /r/abc123  ->  r.html?id=abc123 (URL in the browser stays short)
+[[redirects]]
+  from = "/r/:id"
+  to = "/r.html?id=:id"
+  status = 200
